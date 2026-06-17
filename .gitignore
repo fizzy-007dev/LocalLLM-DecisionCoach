@@ -5,7 +5,6 @@ __pycache__/
 *.pyd
 .Python
 venv/
-.env
 
 # Flask
 instance/
@@ -14,8 +13,9 @@ instance/
 # OS / Editor
 .DS_Store
 Thumbs.db
-.vscode/
 .idea/
 
 # Logs
 *.log
+config.bat
+node_modules
